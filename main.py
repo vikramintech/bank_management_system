@@ -5,8 +5,8 @@ from pathlib import Path
 
 
 class Bank:
-    database = "data.json"
-
+    database = "/tmp/data.json"
+    
     def __init__(self):
         if Path(self.database).exists():
             with open(self.database, "r") as f:
